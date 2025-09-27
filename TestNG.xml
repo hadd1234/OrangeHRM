@@ -1,0 +1,9 @@
+<suite name="Orage HRMS">
+	<test name = "My Test">
+		<classes>
+			<class name="Regression.LoginTest"/>
+			<class name="Regression.TestForgotPassword"/>
+			<class name="Regression.AddEmployeeTest"/>
+		</classes>
+	</test>
+</suite>

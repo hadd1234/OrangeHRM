@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Orage HRMS]">
+  <test thread-count="5" name="My Test(failed)">
+    <classes>
+      <class name="Regression.AddEmployeeTest">
+        <methods>
+          <include name="clear"/>
+        </methods>
+      </class> <!-- Regression.AddEmployeeTest -->
+      <class name="Regression.LoginTest">
+        <methods>
+          <include name="logintest"/>
+          <include name="clear"/>
+        </methods>
+      </class> <!-- Regression.LoginTest -->
+      <class name="Regression.TestForgotPassword">
+        <methods>
+          <include name="clear"/>
+        </methods>
+      </class> <!-- Regression.TestForgotPassword -->
+    </classes>
+  </test> <!-- My Test(failed) -->
+</suite> <!-- Failed suite [Orage HRMS] -->

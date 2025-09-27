@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-27T23:19:19 IST" name="Default suite" finished-at="2025-06-27T23:19:59 IST" duration-ms="40403">
+    <groups>
+    </groups>
+    <test started-at="2025-06-27T23:19:19 IST" name="Default test" finished-at="2025-06-27T23:19:59 IST" duration-ms="40403">
+      <class name="Regression.AddRecruitmentTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Regression.AddRecruitmentTest@3382f8ae]" started-at="2025-06-27T23:19:19 IST" name="setup" finished-at="2025-06-27T23:19:25 IST" duration-ms="6494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addRecruitment()[pri:0, instance:Regression.AddRecruitmentTest@3382f8ae]" started-at="2025-06-27T23:19:25 IST" name="addRecruitment" finished-at="2025-06-27T23:19:48 IST" duration-ms="23295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addRecruitment -->
+        <test-method is-config="true" signature="cleanUp()[pri:0, instance:Regression.AddRecruitmentTest@3382f8ae]" started-at="2025-06-27T23:19:48 IST" name="cleanUp" finished-at="2025-06-27T23:19:59 IST" duration-ms="10536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUp -->
+      </class> <!-- Regression.AddRecruitmentTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
